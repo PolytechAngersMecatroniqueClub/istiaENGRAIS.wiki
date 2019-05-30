@@ -30,6 +30,7 @@
 
 # ROS
 * roscore should be started on a device with the following IP address: 192.168.10.200
+* global frame : body
 * LiDAR 1
   * should be processed by the raspberry pi 3
   * frame: laser1
