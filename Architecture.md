@@ -28,7 +28,13 @@
    * MAC : 00:06:77:0c:31:9a
    * IP : 192.168.10.112
 
-# ROS:
-
-roscore should be started on a device with the following IP address: 192.168.10.200
-    
+# ROS
+* roscore should be started on a device with the following IP address: 192.168.10.200
+* LiDAR 1
+  * should be processed by the raspberry pi 3
+  * frame: laser1
+  * scan topic: /scan1
+* LiDAR 2
+  * should be processed by the raspberry pi 4
+  * frame: laser2
+  * scan topic: /scan2    
